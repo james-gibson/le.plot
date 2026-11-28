@@ -2,7 +2,7 @@
 title: When a row is added
 description: The plot's admission rule — what it observes, the evidence a row needs, and why provenance is not one.
 order: 5
-updated: 2026-11-17
+updated: 2026-11-28
 tags: rule, admission, plot
 seeds: maintainer
 ---
@@ -63,22 +63,23 @@ A row is refused, or demoted to a link in prose, when:
 
 ## The audit, as a receipt
 
-lab-safety's register names eight peers. Five were on the plot before this page existed:
+lab-safety's register names eight peers. All eight are on the plot; five were there before this
+page existed, and three were filed on 2026-11-28:
 
 | peer | on the plot | note |
 | --- | --- | --- |
 | lezz.go | yes | the host |
 | ocd-smoke-alarm | yes | the monitor |
 | adhd | yes | the dashboard |
-| tuner | **no** | the broadcaster — named by lab-safety, absent here |
+| tuner | yes | the broadcaster — filed 2026-11-28 |
 | isotope | yes | the protocol |
-| pickled-onions | **no** | the chronicler — named by lab-safety, absent here |
-| lab-safety | **no** | the observatory itself — named by lab-safety, absent here |
+| pickled-onions | yes | the chronicler — filed 2026-11-28 |
+| lab-safety | yes | the observatory itself — filed 2026-11-28; its runtime checks are still a proposal |
 | fire-marshall | yes | the counter display |
 
-That table is the rule doing its job: three peers are named by the register the plot claims to
-observe, and three tables are missing. Filing them is the next act; amending the rule to admit them
-is not necessary, because they already qualify.
+That table is the rule doing its job: when it was written, three peers were named by the register
+the plot claims to observe and three tables were missing. Filing them needed no amendment to the
+rule, because they already qualified.
 
 ## The mechanical half
 
