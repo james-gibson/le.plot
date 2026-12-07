@@ -715,7 +715,7 @@ export const PLOT: PlotRow[] = [
   {
     id: 'zaphood',
     entity: 'zaphood',
-    title: 'The Office of Z.B. — a 1998 homepage, built on purpose',
+    title: 'The Office of Z.B. — a fictional anti-pattern fixture',
     role: 'seed',
     group: 'examples',
     rung: 0,
@@ -733,7 +733,7 @@ export const PLOT: PlotRow[] = [
     ],
     ships: [],
     vendors: { version: '29d863e', overrides: ['RULES-06'] },
-    note: 'A seed cloned from the starter that breaks every polite rule of the internet on purpose: the content model survives the taste.',
+    note: 'A fictional anti-pattern fixture cloned from the starter: a joke homepage that breaks every polite rule of the internet on purpose. Not a real office and not a template.',
     at: row(1310, 280),
   },
   {
