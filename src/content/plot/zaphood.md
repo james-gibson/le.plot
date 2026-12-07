@@ -1,17 +1,18 @@
 ---
 title: zaphood
-description: The Office of Z.B. — a 1998 homepage built on purpose, by the seed that proves the pattern is not the taste.
+description: The Office of Z.B. — a fictional anti-pattern fixture, not a real office or a template.
 order: 18
-updated: 2026-11-17
-tags: fork, parody
+updated: 2026-12-07
+tags: fork, parody, fiction, fixture
 seeds: reader, maintainer
 ---
 
 # zaphood
 
-The Office of Z.B. is a seed cloned from `le.gume`, and it is a joke: a homepage built to break every
-polite rule of the internet. A marquee. A blink. A tiled background. A visitor counter. A webring.
-An under-construction banner. An awards page the Office gave itself.
+The Office of Z.B. is a seed cloned from `le.gume`, and it is a **fictional anti-pattern fixture**:
+a joke homepage built to break every polite rule of the internet, not a real office and not a
+template. A marquee. A blink. A tiled background. A visitor counter. A webring. An under-construction
+banner. An awards page the Office gave itself.
 
 Underneath, it is the same content model, the same derived navigation, the same prerender and the
 same publish gate. That is the point. The pattern survives a taste you would not defend.
