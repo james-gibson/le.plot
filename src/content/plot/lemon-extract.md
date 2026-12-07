@@ -2,7 +2,7 @@
 title: "@lemon/extract"
 description: A CLI that reads a TypeScript monorepo's tsconfigs and reports what each one includes.
 order: 16
-updated: 2026-11-17
+updated: 2026-12-07
 tags: package, typescript
 seeds: grower
 ---
@@ -27,20 +27,25 @@ npx @lemon/extract
 That is the whole of 0.2.11. It assumes `tsc` is available globally, and it reads configs rather
 than changing them — the report is the product.
 
-## Two READMEs, one package
+## The README split
 
-The repository at `gibsunas/lemon-extract` now describes a much larger plan: a self-configuring
-tool that scans deployments, finds projects on a retired dependency version and opens the pull
-requests to fix them. That is **not** in the published package; the last npm publish is from 2022,
-and the newest copy on npm still counts tsconfigs.
+The repository now states the split explicitly. The published npm package is `0.2.11`, last
+published on 2021-10-01 with its latest registry modification on 2022-04-06. The source checkout is
+`0.3.0` and is not published; it adds a read-only GitHub viewer and a read-only MCP surface. The
+self-configuring plan — deployment scans, dependency floors, pull requests and repair — lives in
+[`docs/plan.md`](https://github.com/gibsunas/lemon-extract/blob/main/docs/plan.md) and is not
+shipped.
 
-The row records the package that exists. The plan is worth reading on GitHub, and it is not what
-`npx @lemon/extract` does today.
+The row records the package that exists. `npx @lemon/extract` still gets `0.2.11`, which counts
+tsconfigs. The newer source and the plan are worth reading, and neither is what the published
+command does today.
 
 ## What it costs
 
-- **A stale publish.** The package has not changed since 2022 while its repository has a newer
-  ambition. `npx` gets the old behaviour, so the README on npm is the honest one.
+- **A stale publish.** npm latest is `0.2.11`; the source `0.3.0` with the GitHub viewer and MCP
+  surface is not published. `npx` gets the old behaviour, so the published README is the honest one.
+- **A split surface.** The source README describes a read-only GitHub viewer and MCP tools; those
+  are not available from `npx @lemon/extract`.
 - **A global assumption.** It needs `tsc` on `PATH`; in a container that only pins the local
   compiler, it fails before it reports anything.
 - **A report, not a repair.** Finding the misconfigured config is the cheap half; deciding which
